@@ -1,0 +1,102 @@
+/* Add this to a style.css file or inside <style> tags in the <head> */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #333;
+}
+
+h1 {
+  margin-top: 20px;
+  font-size: 2.5rem;
+  color: #222;
+}
+
+.choices {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+  gap: 30px;
+}
+
+.choice {
+  width: 120px;
+  height: 120px;
+  background-color: #fff;
+  border-radius: 50%;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.choice:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.choice img {
+  width: 70px;
+  height: 70px;
+}
+
+.score-board {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-bottom: 30px;
+}
+
+.score {
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.score:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  background-color: #f0f8ff;
+}
+
+.score p:first-child {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.score p:last-child {
+  font-size: 1rem;
+  margin-top: 8px;
+  color: #666;
+  text-transform: uppercase;
+}
+
+.msg-container {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+#msg {
+  background-color: #221d1d;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #faf8f8;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+#msg:hover {
+  transform: scale(1.03);
+}
+
